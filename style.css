@@ -251,6 +251,16 @@ button{
 .proyek-kedua{
   margin-top:95px
 }
+.proyek-mindhealth img{
+  height:auto;
+  aspect-ratio:16/9
+}
+.proyek-mindhealth .tautan-biasa{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px
+}
 .grid-keahlian{
   display:grid;
   grid-template-columns:repeat(3,1fr);
